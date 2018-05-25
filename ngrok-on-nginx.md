@@ -6,6 +6,8 @@ cd ~/ts_environment
 ./scripts/nginx.sh
 ```
 
+Start ngrok with `ngrok http 80 --subdomain [your-ngrok-id]`
+
 # template
 ```
 server {

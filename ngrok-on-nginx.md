@@ -1,4 +1,7 @@
 Put this file at `/usr/local/etc/nginx/servers/[your-site-directory].conf`
+Make sure you run the latest version of nginx.conf if you haven't updated since 5/25/2018.
+`cd ~/ts_environment`
+`./scripts/nginx.sh`
 
 ```
 server {

@@ -12,6 +12,7 @@ To serve up `~/Sites/[your-site-name]` from `[your-ngrok-id].ngrok.io`
 2. Start ngrok with `ngrok http 80 --subdomain [your-ngrok-id]`
 3. Replace `[your-username]`, `[your-ngrok-id]`, and `[your-site-name]` in the template below. (For sites with a different web root, you will need to set the rootpath like `[your-site-name]/web`)
 4. Put the file at `/usr/local/etc/nginx/servers/[your-site-name].conf`
+5. `brew services restart nginx`
 
 # [your-site-name].conf template
 ```

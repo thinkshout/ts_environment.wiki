@@ -8,7 +8,7 @@ trash /usr/local/var/mysql
 brew reinstall mariadb
 brew services start mariadb
 
-mysql_secure_installation
+sudo mysql_secure_installation
 ```
 
 In the mysql installation wizard, type <kbd>ENTER</kbd>, <kbd>ENTER</kbd>, `root`, `root`, <kbd>ENTER</kbd>, <kbd>ENTER</kbd>, <kbd>ENTER</kbd>, <kbd>ENTER</kbd>

@@ -4,7 +4,7 @@ In case your database becomes corrupted (computer crash or some other disaster),
 
 ```
 brew services stop mariadb
-rmtrash /usr/local/var/mysql
+trash /usr/local/var/mysql
 brew reinstall mariadb
 brew services start mariadb
 
